@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mind Map AI</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Search Stage (Visible by default now) -->
+    <div id="search-container" class="center-stage">
+        <h1 class="logo">AI Mind Map</h1>
+        <div class="search-box">
+            <input type="text" id="search-input" placeholder="Wpisz temat (np. Pilka nozna)..." autocomplete="off">
+            <div class="search-icon"></div>
+        </div>
+    </div>
+
+    <div id="canvas-container" class="hidden">
+        <svg id="connections-layer"></svg>
+        <div id="nodes-layer"></div>
+        <div id="overlay-gradient"></div>
+
+        <button id="deep-btn" class="hidden">
+            <span class="deep-text">Głębiej</span>
+            <span class="deep-icon">✨</span>
+        </button>
+    </div>
+
+    <script src="database.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
